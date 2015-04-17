@@ -32,8 +32,9 @@ final_df.columns = ['Expense Name', 'Amount']
 expense_df = final_df.sort(columns='Amount')
 expense_df = expense_df.set_index('Expense Name')
 
-small_expense = expense_df[(expense_df.index != "TOTAL") &
-                           (expense_df.index != "Bond Proceeds Fund (General Fund Debt Service)")]
+exclude_index = ["TOTAL", "Bond Proceeds Fund (General Fund Debt Service)"]
+small_expense = expense_df[(expense_df.index != exclude_index[0]) &
+                           (expense_df.index != exclude_index[1])]
 
 pd.options.display.mpl_style = 'default'
 small_expense.plot(kind='barh', figsize=[6, 10],
