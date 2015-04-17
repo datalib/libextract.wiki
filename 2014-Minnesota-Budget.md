@@ -40,4 +40,4 @@ small_expense.plot(kind='barh', figsize=[6, 10],
                    title="2014 MN Capital Budget Spending")
 ```
 
-![2014 MN Capital Budget Spending](http://i.imgur.com/oQ7hDaZ.png)
+![2014 MN Capital Budget Spending](http://i.imgur.com/9Z8Drya.png)
