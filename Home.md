@@ -1,0 +1,1 @@
+Welcome to libextract's wiki. Please visit the *recipe's* on the sidebar!
