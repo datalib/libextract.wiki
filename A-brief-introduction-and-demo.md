@@ -14,7 +14,8 @@ from requests import get
 
 from libextract import extract # our standard extraction method
 from libextract.strategies import TABULAR # for when dealing with tables
-from libextract import prototypes # currently found in 'fuzzy-table-formatter' branch
+# currently found in 'fuzzy-table-formatter' branch
+from libextract import prototypes
 
 url = "http://en.wikipedia.org/wiki/Human_height"
 human_heights = get(url)
